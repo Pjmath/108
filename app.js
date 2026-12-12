@@ -1,5 +1,5 @@
 // 鵬展 108 考點影片導向：讀 Google 試算表（發佈為 CSV）
-const SHEET_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSsejGcCaU_v7zK9vN-TMiv1oAdIXsRFDLcP53JJiyvDuPrbLc1y30qbslgSImYgXkLCrfstJc0ngUy/pub?output=csv';
+const SHEET_CSV = 'https://docs.google.com/spreadsheets/d/1xdGTxakp4Ym05OcoMaupQssoxP6w9Twg_O8SX_l5JOc/gviz/tq?tqx=out:csv&headers=1';
 function parseCSV(t){const r=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
  if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
  else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}
